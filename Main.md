@@ -26,5 +26,7 @@
 
 * CodeUp (코딩 테스트 등)
 
-* JAVA 작년 과정 참고자료
-> https://github.com/heegyun/HRD_JAVA
+***
+
+### JAVA 작년 과정 참고자료
+https://github.com/heegyun/HRD_JAVA
