@@ -2,20 +2,41 @@
 ## 자바01
 
 ### 1. 자바 환경설정
-* https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 JDK22 다운로드)
+https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 JDK22 다운로드)
 
-* https://www.eclipse.org/downloads/ (이클립스 다운로드)
+https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 
-* 클래스 생성
-클래스 명 : 첫 글자는 대문자
-Spuerclass : 최상위 부모 클래스
-메소드 역할 = 함수
+* Programming
+> 자바는 대.소문자 구분함
 
-패키지 : 클래스들을 묶어 놓은 단위
+> 한 줄 주석 : //
+
+> 여러 줄 주석 : /*  */
+
+> Doc주석 : /** (엔터)
+
+
+> 개행 : \n (print문에서 사용)
+
+> 띄어쓰기 : \t
+
 
 * 자바 선언 순서
-패키지 -> 클래스 -> 메소드
+> 패키지 -> 클래스 -> 메소드
+
+* Class
+> 클래스 명 : 첫 글자는 대문자
+
+> Spuerclass : 최상위 부모 클래스
+
+* Package
+> 클래스들을 묶어 놓은 단위
+
+
+* Method
+> 역할 = 함수
+
 
 
 ***
