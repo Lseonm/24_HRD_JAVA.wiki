@@ -1,11 +1,11 @@
 # 객체지향프로그래밍 기초
 ## 자바01
 
-* 1. 자바 환경설정
-https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 JDK 다운 URL)
+### 1. 자바 환경설정
+* https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 JDK 다운 URL)
 설치 및 실행
 
-https://www.eclipse.org/downloads/ (이클립스 다운로드 URL)
+* https://www.eclipse.org/downloads/ (이클립스 다운로드 URL)
 설치 및 실행
 
 
