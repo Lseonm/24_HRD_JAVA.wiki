@@ -7,6 +7,9 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 
 https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 
+## 2. 첫 번째 예제
+
+
 * Programming
 > 자바는 대.소문자 구분함
 
