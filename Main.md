@@ -19,7 +19,7 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 
 ###  2. JAVA 기본
-첫 번째 예제 : [Ex01](https://github.com/Lseonm/24_HRD_JAVA/blob/main/Hello.java)
+예제 : [Ex01](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/Hello.java)
 
 * Programming
 > 자바는 대.소문자 구분함
@@ -56,6 +56,7 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 
 ### 3. 변수 1
+예제 : [Ex02](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest1.java)
 
 * 메모리 주소를 기억하기 어려워 변수로 라벨을 붙여 기억하기 쉽게 만듬
 
@@ -73,6 +74,10 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 
 ### 4. 변수 2
+예제
+[Ex03](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest2.java)
+[Ex04](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest3.java)
+
 * 자료형 = 데이터 타입 => 같은 뜻임
 
 
@@ -90,6 +95,10 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 
 ### 5. 입력 장치 Scanner
+예제
+[Ex05](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest4.java)
+[Ex06](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest5.java)
+
 * Scanner 함수를 사용하기 위해서 import 먼저 해줘야 함
 > import java.util.Scanner; 
 
@@ -103,6 +112,8 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 > 정수형 : nextInt();
 
 > 실수형 : nextDouble(); nextFloat(); 
+
+* 문자열을 비교할 때는 equals 함수를 사용해야 함 (== 비교 X)
 
 
 
