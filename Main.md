@@ -7,7 +7,8 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 
 https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 
-## 2. 첫 번째 예제
+###  2. 첫 번째 예제
+[Ex01](https://github.com/Lseonm/24_HRD_JAVA/blob/main/Hello.java)
 
 
 * Programming
