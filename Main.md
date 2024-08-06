@@ -94,7 +94,7 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 > 문자열(숫자)을 정수형으로 타입을 바꿔줌
 
 
-### 5. 입력 장치 Scanner
+### 5. 입력 함수 Scanner
 예제
 [Ex05](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest4.java)
 [Ex06](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest5.java)
