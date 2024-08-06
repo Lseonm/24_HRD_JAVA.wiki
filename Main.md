@@ -56,7 +56,7 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 
 ### 3. 변수 1
-예제 : [Ex02](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest1.java)
+예제 : [Ex02](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest1.java)
 
 * 메모리 주소를 기억하기 어려워 변수로 라벨을 붙여 기억하기 쉽게 만듬
 
@@ -75,8 +75,8 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 ### 4. 변수 2
 예제
-[Ex03](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest2.java)
-[Ex04](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest3.java)
+[Ex03](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest2.java)
+[Ex04](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest3.java)
 
 * 자료형 = 데이터 타입 => 같은 뜻임
 
@@ -96,8 +96,8 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 ### 5. 입력 장치 Scanner
 예제
-[Ex05](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest4.java)
-[Ex06](https://github.com/Lseonm/24_HRD_JAVA/blob/main/VarTest5.java)
+[Ex05](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest4.java)
+[Ex06](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest5.java)
 
 * Scanner 함수를 사용하기 위해서 import 먼저 해줘야 함
 > import java.util.Scanner; 
