@@ -12,14 +12,6 @@
 
 
 
-
-
-***
-
-### HRD_JAVA 작년 과정 참고자료
-https://github.com/heegyun/HRD_JAVA
-
-
 ***
 
 ### TIP
@@ -33,3 +25,6 @@ https://github.com/heegyun/HRD_JAVA
 웹 풀스택 개발자 기본 : 자바, 스프링, 자바스크립트
 
 * CodeUp (코딩 테스트 등)
+
+### JAVA 작년 과정 참고자료
+https://github.com/heegyun/HRD_JAVA
