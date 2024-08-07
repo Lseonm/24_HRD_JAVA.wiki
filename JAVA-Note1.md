@@ -10,6 +10,8 @@
 
 * Alt + 방향키 : 해당 줄 위치 이동
 
+* Alt + Shift + R : Rename
+
 
 ### 1. 자바 환경설정
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 JDK22 다운로드)
