@@ -2,6 +2,8 @@
 ## JAVA
 
 ### 1. 조건문
+if 예제 : [Ex1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/IfExam.java)
+[Ex2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/IfExam2.java)
 
 * 조건 하나 : if문
 
@@ -26,6 +28,15 @@
 
 
 ### 2. 반복문
+for문 예제 : [Ex6](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/ForExam1.java)
+[Ex7](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/ForExam2.java)
+[Ex8](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/Game2.java)
+
+while 예제 : [Ex3](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/WhileExam1.java)
+[Ex4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/WhileExam2.java)
+
+do while 예제 : [Ex5](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/DoWhileExam.java)
+
 
 * for 반복문
 > for(초기값; 조건식; 증감식)으로 구성 => ex) for(int i=0; i<10; i++) { }
