@@ -75,7 +75,7 @@ do while 예제 : [Ex9](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/Do
 > ex) 참조 타입 : String st = new String("참조 타입");
 
 
-### 5. 함수
+### 5. 문자열 함수
 * 변수의 길이 확인 : .length()
 
 * 문자열에서 인덱스의 문자 추출 : .charAt(인덱스 번호)
