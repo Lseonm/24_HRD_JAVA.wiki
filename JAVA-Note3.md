@@ -4,6 +4,9 @@
 
 ### 1. 배열
 예제 : [Ex1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/RefType.java)
+[Ex2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/ArrayEx.java)
+[Ex3](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/ScoreProgramming.java)
+
 
 * 배열 선언 방식
 > 자료형[] 변수; (이게 일반적)
@@ -22,7 +25,8 @@
 
 
 ### 2. 다차원 배열
-예제 : 
+예제 : [Ex4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/MultArrayEx.java)
+[Ex5](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/MultArrayEx2.java)
 
 * 다차원 배열 선언 방식
 
@@ -40,6 +44,10 @@
 
 
 ### 4. 열거 타입 (Enum)
+예제 : [Ex6-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Week.java)
+[Ex6-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/EnumEx.java)
+
+
 * 열거 타입 이름의 첫 글자는 대문자로 하고 camel 스타일 (ex) maxSpeed)로 하는게 관례임
 
 * 열거 타입의 값은 상수로 모두 대문자로 쓰는 것이 관례임
@@ -59,6 +67,10 @@
 
 
 ### 6. 객체 지향 프로그래밍 OOP (중요)
+예제 : [Ex7-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Person.java)
+[Ex7-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/PersonEx.java)
+
+
 * 객체들을 먼저 만들고, 이 객체들을 하나씩 조립해 상호작용 시켜 완성된 프로그램을 만드는 것
 
 * 객체 모델링 (클래스 선언) : 현실 세계의 사물을 자바의 속성(필드)과 동작(메소드)으로 구분 시키는 것
@@ -66,6 +78,9 @@
 > 객체 모델링의 구성을 (클래스 멤버)라고 함
 
 > 생성자 : new 연산자로 객체를 생성할 때 객체의 초기화 역할 (선언 형태는 메소드와 비슷하지만 생성자는 반환 타입이 없음)
+
+  > 객체 모델링시 main 메소드는 필요없음
+
 
 *  클래스 명 : 설계도 이름
 
@@ -106,6 +121,10 @@ ex) void smile() {
 
 
 ### 7. 생성자
+예제 : [Ex8-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Car.java)
+[Ex8-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/CarEx.java)
+
+
 * 생성자 역할 2가지
 > 객체를 생성할 때 호출
 
@@ -145,6 +164,10 @@ ex) void smile() {
 
 
 ### 8. 메소드
+예제 : [Ex9-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Calculator.java)
+[Ex9-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/CalTest.java)
+
+
 * 메소드 선언
 > 메소드 형식 => 리턴타입 메소드명(매개변수) { 실행할 코드 }
 
@@ -181,22 +204,12 @@ ex) void smile() {
 
 
 
-
 ***
+### 교재 문제
+* p.280 13,14,15문제
 
-
-### TIP
-* 배열 내 MAX값 찾기
-> max 값을 받아낼 변수에 먼저 배열의 임의의 인덱스를 대입 시켜줌 ex) max = score[0];
-
-> 그 다음 for문과 if문을 활용해 가장 큰 값을 찾아줌### 
-```
-max = score[0]; // 가상의 값 최고 점수로 설정
-				for(int i=0; i < score.length; i++) {
-					if(score[i] > max) {
-						max = score[i];
-					}
-```
+[Ex10-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Book_Ex13.java)
+[Ex10-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Book_Ex13_1.java)
 
 
 
@@ -225,4 +238,21 @@ public class PM_Ex {
 	}
 
 }
+```
+
+
+***
+
+
+### TIP
+* 배열 내 MAX값 찾기
+> max 값을 받아낼 변수에 먼저 배열의 임의의 인덱스를 대입 시켜줌 ex) max = score[0];
+
+> 그 다음 for문과 if문을 활용해 가장 큰 값을 찾아줌### 
+```
+max = score[0]; // 가상의 값 최고 점수로 설정
+				for(int i=0; i < score.length; i++) {
+					if(score[i] > max) {
+						max = score[i];
+					}
 ```
