@@ -28,14 +28,15 @@ if 예제 : [Ex1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/IfExam.j
 
 
 ### 2. 반복문
-for문 예제 : [Ex6](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/ForExam1.java)
-[Ex7](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/ForExam2.java)
-[Ex8](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/Game2.java)
+for문 예제 : [Ex3](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/ForExam1.java)
+[Ex4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/ForExam2.java)
+[Ex5](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/Game2.java)
 
-while 예제 : [Ex3](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/WhileExam1.java)
-[Ex4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/WhileExam2.java)
+while 예제 : [Ex6](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/WhileExam1.java)
+[Ex7](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/WhileExam2.java)
+[Ex8](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/game1.java)
 
-do while 예제 : [Ex5](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/DoWhileExam.java)
+do while 예제 : [Ex9](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/DoWhileExam.java)
 
 
 * for 반복문
@@ -50,6 +51,7 @@ do while 예제 : [Ex5](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/Do
 
 
 ### 3. Random 함수
+예제 : [Ex10](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/RandomExam.java)
 * 임의의 수를 생성하고 수를 다루는 내장 객체
 > 객체 생성은 참조형 변수 생성 방식과 같음 => new 키워드
 
@@ -89,6 +91,7 @@ do while 예제 : [Ex5](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/Do
 
 
 ### 6. 배열
+예제 : [Ex11](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/RefType.java)
 * 배열 선언
 > 자료형[] 변수; (이게 일반적)
 
