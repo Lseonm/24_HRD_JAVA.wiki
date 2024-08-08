@@ -1,15 +1,6 @@
 # 객체지향프로그래밍 기초 Day3
 ## JAVA
 
-### 객체
-* Calendar 객체
-> 싱글톤 패턴으로 new 키워드로 새로 생성하지 못함 => 사용만 가능
-
-> ex) Calendar cal = Calendar.getInstance();
-
-> Calendar는 상수로 접근 가능한 표현이 많음
-
-> ex) cal.get(Calendar.DAY_OF_WEEK) --> 오늘이 무슨 요일인 지 숫자로 알려줌 (1~7 : 일~토)
 
 ### 1. 배열
 예제 : [Ex1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/RefType.java)
@@ -54,7 +45,20 @@
 * 열거 타입의 값은 상수로 모두 대문자로 쓰는 것이 관례임
 
 
+### 5. 객체
 
+* Calendar 객체
+> 싱글톤 패턴으로 new 키워드로 새로 생성하지 못함 => 사용만 가능
+
+> ex) Calendar cal = Calendar.getInstance();
+
+> Calendar는 상수로 접근 가능한 표현이 많음
+
+> ex) cal.get(Calendar.DAY_OF_WEEK) --> 오늘이 무슨 요일인 지 숫자로 알려줌 (1~7 : 일~토)
+
+
+### 6. 객체 지향 프로그래밍 (중요)
+* 
 
 
 
@@ -65,7 +69,8 @@
 ### 프로그래머스 예제
 * 입력받은 str을 입력받은 n 만큼 반복
 
-`import java.util.Scanner;
+```
+import java.util.Scanner;
 
 public class PM_Ex {
 
@@ -80,10 +85,21 @@ public class PM_Ex {
 		
 	}
 
-}`
+}
+```
 
 
 ***
 
 ### TIP
-* 
+* 배열 내 MAX값 찾기
+> max 값을 받아낼 변수에 먼저 배열의 임의의 인덱스를 대입 시켜줌 ex) max = score[0];
+
+> 그 다음 for문과 if문을 활용해 가장 큰 값을 찾아줌### 
+```
+max = score[0]; // 가상의 값 최고 점수로 설정
+				for(int i=0; i < score.length; i++) {
+					if(score[i] > max) {
+						max = score[i];
+					}
+```
