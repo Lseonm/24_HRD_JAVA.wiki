@@ -90,17 +90,6 @@ do while 예제 : [Ex9](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/Do
 * 문자열에서 특정 문자열의 위치 반환 : indexOf("찾을 문자열")
 
 
-### 6. 배열
-예제 : [Ex11](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/RefType.java)
-* 배열 선언
-> 자료형[] 변수; (이게 일반적)
-
-> 자료형 변수[];
-
-* 배열과 for문은 대부분 같이 사용됨
-> for문의 조건식에서 배열의 길이만큼 사용하려면 배열의 변수.length를 하면 됨
-
-
 
 
 
