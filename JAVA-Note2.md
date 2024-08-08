@@ -101,8 +101,7 @@ do while 예제 : [Ex9](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/Do
 
 > 내가 짠 코드
 
-`
-
+```
 	if((MY == 1) && (PC == 2)) {
 			System.out.println("MY 패배 | PC 승리");
 		}else if((MY == 1) && (PC == 3)) {
@@ -120,15 +119,14 @@ do while 예제 : [Ex9](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/Do
 		}else if((MY == 3) && (PC == 2)) {
 				System.out.println("MY 승리 | PC 패배");
 			} 
-`
+```
 
 > 교수님이 짜신 코드
 
-`
-
+```
 	if((MY==1) && (PC==3) || (MY==2) && (PC==1) || (MY==3) && (PC==2))
 		System.out.println("MY 승리 | PC 패배");
 	else {
 		System.out.println("MY 패배 | PC 승리");
 	}
-`
+```
