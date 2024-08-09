@@ -4,7 +4,9 @@
 
 ### 1. 배열
 예제 : [Ex1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day02/RefType.java)
+
 [Ex2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/ArrayEx.java)
+
 [Ex3](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/ScoreProgramming.java)
 
 
@@ -26,6 +28,7 @@
 
 ### 2. 다차원 배열
 예제 : [Ex4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/MultArrayEx.java)
+
 [Ex5](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/MultArrayEx2.java)
 
 * 다차원 배열 선언 방식
