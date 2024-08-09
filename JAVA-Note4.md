@@ -62,6 +62,8 @@ private : 완전 은닉 (외부 접근 금지(내부만))
 
 
 ### 5. 캡슐화 (정보 은닉) 
+예제 : 
+
 *  다른 클래스에서 현재 클래스의 중요한 데이터(멤버 변수)의 값을 마음대로 바꾸지 못하게 함
 
 *  접근제한자 private로 정보 은닉
@@ -82,6 +84,7 @@ Source -> Generate Getters and Setters
 
 
 ### 6. 상속
+예제 : 
 
 * 자식 클래스에 extends 키워드 사용
 
@@ -118,6 +121,8 @@ Source -> Generate Getters and Setters
 
 
 ### 8. 다형성
+예제 : 
+
 * 다형성 = 자동 타입 변환 + 메소드 오버라이딩
 
 
@@ -134,7 +139,7 @@ Source -> Generate Getters and Setters
 ### TIP
 * import static java.lang.System.out;
 ```
-> out.println(" "); 만 써도 출력문 출력됨
+out.println(" "); 만 써도 출력문 출력됨
 ```
 
 * 디지털 문해력 키우기 (생각한 대로 코드 작성 및 코드 읽기)
@@ -148,4 +153,11 @@ Source -> Generate Getters and Setters
 ```
 
 * 이클립스에서 한글 상태, 영문 상태별 단축키
-> 한글 상태일 경우 주석 단축키 사용 안됨
+```
+한글 상태일 경우 주석 단축키 사용 안됨
+```
+
+* 이클립스 메뉴 사용
+```
+> Source 에 미리 정의된 메소드 형태 사용 가능
+```
