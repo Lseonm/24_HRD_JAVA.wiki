@@ -3,7 +3,10 @@
 
 
 ### 1. 클래스 복습
-예제 : 
+예제 : [Ex1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Main.java)
+
+[Ex2-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Person.java)
+[Ex2-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/JobApp.java)
 
 * 클래스 멤버 구성
 ```
@@ -62,7 +65,8 @@ private : 완전 은닉 (외부 접근 금지(내부만))
 
 
 ### 5. 캡슐화 (정보 은닉) 
-예제 : 
+예제 : [Ex3-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Account1.java)
+[Ex3-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/BankApp.java)
 
 *  다른 클래스에서 현재 클래스의 중요한 데이터(멤버 변수)의 값을 마음대로 바꾸지 못하게 함
 
@@ -71,7 +75,10 @@ private : 완전 은닉 (외부 접근 금지(내부만))
 *  허용 방법
 > 내가 설정한 메소드로를 이용해서만 변경 가능 (getter, setter 메소드) 
 
+
 * 접근자(변경자)메소드
+예제 : [Ex4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GetterSetter.java)
+
 > getter : 정보은닉 필드 값 확인
 
 > setter : 정보은닉 필드 값 설정 
@@ -84,7 +91,9 @@ Source -> Generate Getters and Setters
 
 
 ### 6. 상속
-예제 : 
+예제 : [Ex5-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Phone.java)
+[Ex5-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/SmartPhone.java)
+[Ex5-3](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/SmartPhoneExample.java)
 
 * 자식 클래스에 extends 키워드 사용
 
@@ -103,7 +112,14 @@ Source -> Generate Getters and Setters
 > 부모, 자식 모두 기본 생성자 일 경우 생략해도 자동으로 사용됨
 
 
+
 * 메소드 오버라이딩
+예제 : [Ex6-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Tire.java)
+[Ex6-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/KumhoTire.java)
+[Ex6-3](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/HankookTire.java)
+[Ex6-4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GetterSetter.java)
+
+
 > 부모 --> 자식 메소드를 물려받은 걸 고쳐쓰는 것
 
 ```
@@ -121,7 +137,7 @@ Source -> Generate Getters and Setters
 
 
 ### 8. 다형성
-예제 : 
+예제 : [Ex7](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GameTest.java)
 
 * 다형성 = 자동 타입 변환 + 메소드 오버라이딩
 
@@ -154,10 +170,10 @@ out.println(" "); 만 써도 출력문 출력됨
 
 * 이클립스에서 한글 상태, 영문 상태별 단축키
 ```
-한글 상태일 경우 주석 단축키 사용 안됨
+영문 상태일 경우 주석 단축키 사용 안됨
 ```
 
 * 이클립스 메뉴 사용
 ```
-> Source 에 미리 정의된 메소드 형태 사용 가능
+> 메뉴 Source 에 미리 정의된 메소드 형태 사용 가능
 ```
