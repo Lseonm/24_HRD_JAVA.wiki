@@ -12,6 +12,14 @@
 
 * Alt + Shift + R : Rename
 
+***
+
+
+### 교수님 JAVA 참고자료
+https://github.com/heegyun
+
+***
+
 
 ### 1. 자바 환경설정
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 JDK22 다운로드)
@@ -135,8 +143,3 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 
 * 개발자용 폰트 (가독성 향상)
 > https://github.com/naver/d2codingfont (D2 Conding Font)
-
-***
-
-### JAVA 작년 과정 참고자료
-https://github.com/heegyun/HRD_JAVA
