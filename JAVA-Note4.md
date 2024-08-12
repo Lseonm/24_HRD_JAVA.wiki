@@ -151,10 +151,13 @@ Source -> Generate Getters and Setters
 
 ### 7. final 
 * fianl 클래스
-> 상속 불가 (자식 클래스 만들 수 없음)
+> 상속 불가 (자식(하위) 클래스 만들 수 없음)
 
 * final 메소드
 > 메소드 오버라이딩 할 수 없음
+
+* final 변수
+> 상수 만드는 방법
 
 
 
