@@ -76,12 +76,32 @@ private : 완전 은닉 (외부 접근 금지(내부만))
 > 내가 설정한 메소드로를 이용해서만 변경 가능 (getter, setter 메소드) 
 
 
+> getter, setter는 무조건 public으로 해놔야 함
+
+
 * 접근자(변경자)메소드
 예제 : [Ex4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GetterSetter.java)
 
 > getter : 정보은닉 필드 값 확인
 
 > setter : 정보은닉 필드 값 설정 
+
+
+* setter는 매개변수 O, 반환 X
+
+* getter는 매개변수 X, 반환 O
+
+```
+ex) public void setName(String name) {
+		this.name = name;
+	}
+	
+	public String getName() {
+		return name;
+	}
+```
+
+
 
 * 함수 자동완성 (이클립스)
 ```
