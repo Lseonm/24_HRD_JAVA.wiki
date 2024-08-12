@@ -211,8 +211,8 @@ ex) void smile() {
 ### 교재 문제
 * p.280 13,14,15문제
 
-[Ex10-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Book_Ex13.java)
-[Ex10-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Book_Ex13_1.java)
+[Ex6](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Book_Ex13.java)
+[Ex7](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Book_Ex13_1.java)
 
 
 
