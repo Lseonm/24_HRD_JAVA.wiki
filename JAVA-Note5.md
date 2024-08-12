@@ -76,6 +76,7 @@ ex) public class DrawableRectangle extends Rectangle implements Drawable { }
 ```
 
 * 다형성
+
 예제 : [차량](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/DriverTest.java)
 
 [dao](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/DaoExample.java)
