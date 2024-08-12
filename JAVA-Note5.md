@@ -3,13 +3,17 @@
 
 
 ### 1. 상속 복습
-예제 : 학교 앱
+학교 앱 : [SchoolApp](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/SchoolApp.java)
+[교수](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/Teacher.java)
+[직원](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/Staff.java)
+[학생](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/Student.java)
+[사람](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/Person.java)
 
 
 
 
 ### 2. 추상 클래스
-예제 : 
+예제 : [동물](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/AnimalTest.java)
 
 ```
 상위 클래스는 하위 클래스에 대한 목차 등 대략적인 내용 작성
@@ -48,6 +52,13 @@ ex) Animal animal = new Animal(); --> X (오류)
 
 
 ### 3. 인터페이스
+예제 : [동물](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/AnimalTest.java)
+
+[프린트 인터페이스](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/Printable.java)
+[프린트](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/PrintText.java)
+
+[게임 무기](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/Main.java)
+
 * 추상 클래스 보다 더 강제적인 클래스
 
 > 정상적인 클래스, 메소드가 없음
@@ -65,6 +76,10 @@ ex) public class DrawableRectangle extends Rectangle implements Drawable { }
 ```
 
 * 다형성
+예제 : [차량](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/DriverTest.java)
+
+[dao](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/DaoExample.java)
+
 ```
 매개변수 타입을 인터페이스로 선언하면 메소드 호출 시 다양한 구현 객체를 대입할 수 있음
 ```
@@ -91,6 +106,8 @@ ex) public class DrawableRectangle extends Rectangle implements Drawable { }
 
 
 ### 4. 중첩 클래스
+예제 : [중첩 인터페이스 버튼](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/ButtonEx.java)
+
 * 클래스 안에 클래스
 > ex) A클래스 안에 B클래스가 있으면 A 객체를 생성해야만 B 객체를 생성할 수 있음
 
@@ -99,9 +116,23 @@ ex) public class DrawableRectangle extends Rectangle implements Drawable { }
 
 
 * 인터페이스는 내부 클래스(Inner Class)로 많이 사용됨
+예제 : [OK 버튼](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/SwingTest.java)
+
+
+> 내부 (많이 사용됨)
+
+> 익명
+
+> 외부 (사용 거의 안함)
 
 
 
+
+### 5. 이벤트 처리
+예제 : 
+[Action Event](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day05/ActionEx.java)
+* 이벤트 리스너
+> 발생한 이벤트를 처리하는 함수
 
 
 
