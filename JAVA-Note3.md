@@ -47,8 +47,8 @@
 
 
 ### 4. 열거 타입 (Enum)
-예제 : [Ex6-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Week.java)
-[Ex6-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/EnumEx.java)
+예제 : [요일](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Week.java)
+[main](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/EnumEx.java)
 
 
 * 열거 타입 이름의 첫 글자는 대문자로 하고 camel 스타일 (ex) maxSpeed)로 하는게 관례임
@@ -70,8 +70,8 @@
 
 
 ### 6. 객체 지향 프로그래밍 OOP (중요)
-예제 : [Ex7-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Person.java)
-[Ex7-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/PersonEx.java)
+예제 : [Person](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Person.java)
+[main](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/PersonEx.java)
 
 
 * 객체들을 먼저 만들고, 이 객체들을 하나씩 조립해 상호작용 시켜 완성된 프로그램을 만드는 것
@@ -124,8 +124,8 @@ ex) void smile() {
 
 
 ### 7. 생성자
-예제 : [Ex8-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Car.java)
-[Ex8-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/CarEx.java)
+예제 : [Car](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Car.java)
+[main](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/CarEx.java)
 
 
 * 생성자 역할 2가지
@@ -167,8 +167,8 @@ ex) void smile() {
 
 
 ### 8. 메소드
-예제 : [Ex9-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Calculator.java)
-[Ex9-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/CalTest.java)
+예제 : [계산기](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/Calculator.java)
+[main](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day03/CalTest.java)
 
 
 * 메소드 선언
