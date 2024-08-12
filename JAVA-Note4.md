@@ -139,7 +139,14 @@ Source -> Generate Getters and Setters
 ### 8. 다형성
 예제 : [Ex7](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GameTest.java)
 
-* 다형성 = 자동 타입 변환 + 메소드 오버라이딩
+* 다형성
+> 메소드 오버라이딩
+
+
+> 메소드 오버로드
+
+* 다형성 형성 조건
+> 상속
 
 
 
