@@ -3,10 +3,10 @@
 
 
 ### 1. 클래스 복습
-예제 : [Ex1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Main.java)
+예제 : [클래스](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Main.java)
 
-[Ex2-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Person.java)
-[Ex2-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/JobApp.java)
+[인력](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Person.java)
+[구인구직 어플](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/JobApp.java)
 
 * 클래스 멤버 구성
 ```
@@ -65,8 +65,8 @@ private : 완전 은닉 (외부 접근 금지(내부만))
 
 
 ### 5. 캡슐화 (정보 은닉) 
-예제 : [Ex3-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Account1.java)
-[Ex3-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/BankApp.java)
+예제 : [계좌](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Account1.java)
+[은행어플](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/BankApplication.java)
 
 *  다른 클래스에서 현재 클래스의 중요한 데이터(멤버 변수)의 값을 마음대로 바꾸지 못하게 함
 
@@ -80,7 +80,7 @@ private : 완전 은닉 (외부 접근 금지(내부만))
 
 
 * 접근자(변경자)메소드
-예제 : [Ex4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GetterSetter.java)
+예제 : [getter,setter](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GetterSetter.java)
 
 > getter : 정보은닉 필드 값 확인
 
@@ -111,9 +111,9 @@ Source -> Generate Getters and Setters
 
 
 ### 6. 상속
-예제 : [Ex5-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Phone.java)
-[Ex5-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/SmartPhone.java)
-[Ex5-3](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/SmartPhoneExample.java)
+예제 : [Phone](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Phone.java)
+[SmartPhone](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/SmartPhone.java)
+[main](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/SmartPhoneExample.java)
 
 * 자식 클래스에 extends 키워드 사용
 
@@ -134,10 +134,10 @@ Source -> Generate Getters and Setters
 
 
 * 메소드 오버라이딩
-예제 : [Ex6-1](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Tire.java)
-[Ex6-2](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/KumhoTire.java)
-[Ex6-3](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/HankookTire.java)
-[Ex6-4](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GetterSetter.java)
+예제 : [타이어](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/Tire.java)
+[타이어 자식](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/KumhoTire.java)
+[타이어 자식](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/HankookTire.java)
+[main](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GetterSetter.java)
 
 
 > 부모 --> 자식 메소드를 물려받은 걸 고쳐쓰는 것
@@ -157,7 +157,7 @@ Source -> Generate Getters and Setters
 
 
 ### 8. 다형성
-예제 : [Ex7](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GameTest.java)
+예제 : [게임](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day04/GameTest.java)
 
 * 다형성
 > 메소드 오버라이딩
