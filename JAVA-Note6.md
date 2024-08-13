@@ -85,6 +85,56 @@ throw new InsufficientException("잔고 부족 : " + (money-balance) + "모자�
 
 
 
+### 4. 보조 스트림 (많이씀)
+
+*  DateInputStream
+> 자료형 : 기본 자료형 사용 (String은 UTF())
+
+> 매개변수 : X
+
+> 변수명 : read + 기본자료형
+```
+ex) String readUTF()
+```
+
+*  DataOutputStream
+> 자료형 : void
+
+> 매개변수 : 해당 자료형 v 
+
+> 변수명 : write + 기본자료형
+```
+ex) void writeUTF(String str)
+```
+
+* 선언
+> 보조스트림 변수 = new 보조스트림(입력스트림);
+```
+InputStreamReader
+-> 바이트 스트림을 문자 스트림으로 변환
+
+BufferedInputStream / BufferedOutputStream
+BufferedReader / BufferedWriter
+-> 입출력 성능 향상
+
+DataInputStream / DataOutputStream
+-> 기본 타입 데이터 입출력
+
+PrintStream, PrintWriter
+-> 줄바꿈 처리 및 형식화된 문자열 출력
+
+ObjectInputStream / ObjectOutputStream
+-> 객체 입출력
+```
+
+* DataInputStream | DataOutputStream 은 한 쌍으로 구성되어야 함
+
+* 보조 스트림은 체인처럼 또 다른 보조 스트림으로 구성할 수 있음
+```
+> 보조스트림2 변수 = new 보조스트림2 (보조스트림1)
+```
+
+* Buffered를 사용하면 실행 성능이 향상됨
 
 
 
