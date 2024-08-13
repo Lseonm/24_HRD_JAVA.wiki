@@ -54,7 +54,7 @@ throw new InsufficientException("잔고 부족 : " + (money-balance) + "모자�
 }
 ```
 
-* getMessage를 통해 오류 내용 (message) 확인 가능
+* getMessage()를 통해 오류 내용 (message) 확인 가능
 
 * io, 네트워크, DB는 무조건 예외 처리를 해야 함
 
