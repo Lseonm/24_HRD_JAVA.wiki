@@ -3,6 +3,8 @@
 
 
 ### 1. 데이터 입출력 복습
+예제 : 
+
 * 데이터 소스 (데이터의 근원)
 > 키보드, 파일, 원격 컴퓨터 
 
@@ -118,10 +120,36 @@ ex) File file = new File("C:/Temp/file.txt");
      File file = new File("C:\\Temp\\file.txt");
 ```
 
+* import java.nio. 안에 존재함
+
 > exists() 메소드로 파일 존재 여부 boolean으로 반환 가능 (true/false)
 
 * Files 클래스
 > Files 클래스는 정적 메소드로 구성되어 있기 때문에 File 클래스처럼 객체로 만들 필요 없음
+```
+ex) try {
+		String data = " " + "id : winter\n" + "email : winter@mycompany.com\n" + "tel : 010-1234-1234";
+			
+		// Path 객체 생성
+		Path path = Paths.get("C:\\temp\\userEx.txt"); // 파일 생성
+			
+		Files.writeString(Paths.get("C:\\\\temp\\\\userEx.txt"), data, Charset.forName("UTF-8")); // 파일에 쓰기
+			
+		System.out.println("파일 유형 : " + Files.probeContentType(path));
+		System.out.println("파일 크기 : " + Files.size(path) + " bytes");
+			
+		String content = Files.readString(path, Charset.forName("UTF-8"));
+		System.out.println(content);
+			
+			
+	} catch(Exception e) {
+		e.getStackTrace();
+	}
+```
+
+
+
+### 2. 
 
 
 
