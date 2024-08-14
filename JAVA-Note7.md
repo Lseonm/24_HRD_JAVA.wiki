@@ -69,6 +69,11 @@
 * 키보드 입력을 통한 데이터 입력은 Ctrl + c 나 Ctrl + d를 눌러 종료하면 -1을 반환함
 ```
 -1 리턴
+
+ex) int n = 0; 
+while((n = System.in.read())!= -1) { }
+
+> Ctrl + c 나 Ctrl + d를 누르면 -1을 반환하니까 그 전까지 무한반복
 ```
 
 * 새로 파일을 만들 때 파일에 저장 할 떄  파일 이름쓰고, true 넣어줘야 파일에 덧붙이기가 가능함 (append 기능)
@@ -76,7 +81,7 @@
 ex) FileOutputStream fos = new FileOutputStream("result.txt", true);
 ```
 
-
+* 
 
 
 
