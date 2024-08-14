@@ -90,12 +90,14 @@ while((n = System.in.read())!= -1) { }
 ```
 
 * 새로 파일을 만들 때 파일에 저장 할 떄  파일 이름쓰고, true 넣어줘야 파일에 덧붙이기가 가능함 (append 기능)
+
 예제 : [새 파일 저장](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day07/FileOut.java)
 ```
 ex) FileOutputStream fos = new FileOutputStream("result.txt", true);
 ```
 
 * 파일 복사
+
 예제 : [파일 복사](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day07/FileCopyAndConsoleOut.java)
 ```
 String fileName = "cpy.txt"; // 복사할 새 파일
@@ -127,6 +129,7 @@ ex) File file = new File("C:/Temp/file.txt");
 > exists() 메소드로 파일 존재 여부 boolean으로 반환 가능 (true/false)
 
 * Files 클래스
+
 예제 : [Files 클래스](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day07/FilesEx.java)
 > Files 클래스는 정적 메소드로 구성되어 있기 때문에 File 클래스처럼 객체로 만들 필요 없음
 ```
@@ -153,8 +156,6 @@ ex) try {
 
 
 ### 2. 네트워크 입출력
-예제 : 
-
 * 네트워크
 > 여러 컴퓨터들을 통신 회선으로 연결한 것
 
@@ -195,13 +196,12 @@ DMBS : 1521
 
 
 ### 3. 자바 네트워크 연결
-예제 : 
+예제 : [InetAddress](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day07/InetAddressEx.java)
 
 * java.net 패키지 (import)
 
 * InetAddress 사용
 > InetAddress는 정적 메소드 -> new 키워드 필요X
-예제 : [InetAddress](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day07/InetAddressEx.java)
 ```
 getByName() : DNS에서 도메인 이름으로 등록된 단 하나의 대표 IP주소 반환
 getAllByName() : 등록된 모든 IP주소를 반환
@@ -212,6 +212,7 @@ getHostAddress() : IP 주소 확인
 
 
 * TCP / UDP
+
 예제 : [서버](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day07/ServerEx.java)
 [클라이언트](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day07/ClientEx.java)
 
