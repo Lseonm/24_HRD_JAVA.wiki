@@ -21,9 +21,9 @@
 ㅇ : 노드
 ```
 * 클래스 변수
-> InputStream 클래스 변수 -> in
+> InputStream 클래스 변수 -> in (ex) System.in.read(); -> 키보드 입력)
 
-> PrintStream 클래스 변수 -> out/err
+> PrintStream 클래스 변수 -> out/err (ex) System.out.write(); -> 콘솔 출력)
 
 
 
@@ -50,8 +50,19 @@
 >  Node Stream : 노드 스트림만이 데이터 소스에 직접 연결이 가능하다.
 (가공 처리X)
 
+
 >  Filter  Stream : 데이터 소스에 직접 연결이 불가능함 -> 데이터 소스에 직접 연결한 Node Stream을 가공하는 역할을 하는 스트림. 
-(따라서 노드 스트림과 연결해서 써야 함)  (가공 처리O)
+따라서 노드 스트림과 연결해서 써야 함  (가공 처리O) 
+=====> BufferedReader / BufferedWriter
+
+기본 버퍼 크기 : 512바이트
+버퍼가 다 쌓이면 한꺼번에 내보냄 ==> flush() : 버퍼가 다 차지 않아도 반환시켜줌.
+
+
+> Brige Stream : 1바이트 데이터를 -> 2바이트로 변환시켜줌
+==> OutputStreamWriter / InputStreamReader
+
+ex) OutputStreamWriter osw = new OutputStreamWriter(System.out); // FileOut.java 콘솔 출력
 ```
 
 
@@ -81,16 +92,51 @@ while((n = System.in.read())!= -1) { }
 ex) FileOutputStream fos = new FileOutputStream("result.txt", true);
 ```
 
-* 
+* 파일 복사
+```
+String fileName = "cpy.txt"; // 복사할 새 파일
+			
+	FileReader fr = new FileReader("src\\day07\\FileOut.java"); // 기존 FileOut 자바 파일을 읽음
+	BufferedReader br = new BufferedReader(fr); // fr을 br에 담았으니 br로 실행함. (효율성 올라감)
+			
+	FileWriter fw = new FileWriter(fileName); // fileName 변수(cpy.txt)에 데이터를 담음
+	BufferedWriter bw = new BufferedWriter(fw); // fw를 bw에 담았으니 bw를 실행
+			
+	OutputStreamWriter osw = new OutputStreamWriter(System.out); // FileOut.java 파일을 콘솔로 출력
+```
+
+* 작업을 다하고 close()를 꼭 해줘야 메모리 부분에서 효율적임 
+> close() : 작업을 종료
 
 
+* File 클래스
+> 사용법
+```
+File file = new File("경로")
 
+ex) File file = new File("C:/Temp/file.txt");
+     File file = new File("C:\\Temp\\file.txt");
+```
 
+> exists() 메소드로 파일 존재 여부 boolean으로 반환 가능 (true/false)
 
+* Files 클래스
+> Files 클래스는 정적 메소드로 구성되어 있기 때문에 File 클래스처럼 객체로 만들 필요 없음
 
 
 
 
 
 ### TIP
-* 
+* 파일 경로를 넣을 때는 역슬래시를 2번 \\ 이나 슬래스 1번 / 을 써줘야 함
+```
+ex) FileReader fr = new FileReader("src\\day07\\FileOut.java");
+
+ex) File file = new File("C:/Temp/file.txt");
+```
+
+* 이클립스 코드 정렬 시키기
+```
+원하는 부분 드래그 후 
+Ctrl + Shift + F
+```
