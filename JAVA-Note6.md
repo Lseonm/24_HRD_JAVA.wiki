@@ -44,6 +44,7 @@ try {
 
 } 
 ```
+* try 입력 후 Ctrl + SpaceBar 하면 자동으로 try-catch문 완성됨
 
 * throws
 > 메소드 내부에서 예외 발생 시 throws 키워드 이용해 메소드를 호출한 곳(객체)으로 예외 떠넘기기
