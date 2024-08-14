@@ -3,12 +3,20 @@
 
 
 ### 1. 복습
-예제 : 쇼핑몰
+예제 : [쇼핑몰 실행](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/ShopLauncher.java)
+[쇼핑몰 메인](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/MyShop.java)
+[인터페이스](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/IShop.java)
+[유저](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/User.java)
+[열거 결제수단](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/PayType.java)
+[제품](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/Product.java)
+[Smart TV](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/SmartTV.java)
+[CellPhone](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/CellPhone.java)
 
 
 
 ### 2. 예외 처리
-예제 : 
+예제 : [계좌](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/AccountEx.java)
+[사용자 예외](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/InsufficientException.java)
 
 * 예외 
 > 잘못된 사용 또는 코딩으로 인한 오류
@@ -61,7 +69,11 @@ throw new InsufficientException("잔고 부족 : " + (money-balance) + "모자�
 
 
 ### 3. 데이터 입출력
-예제 : 
+예제 : [데이터 쓰기](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/FileWriterEx.java)
+
+[데이터 읽기](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/ReadEx.java)
+
+[Input/Output](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day06/DataInOutStream.java)
 
 * 입력 스트림 (InputStream | Reader) : 데이터가 들어옴
 
