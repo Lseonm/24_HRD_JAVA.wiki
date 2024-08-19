@@ -35,8 +35,10 @@
 > Windows (x86, 64-bit), MSI Installer : https://dev.mysql.com/downloads/mysql/
 
 
-* 명령어는 대.소문자 구분 없이 사용가능
-
+### 2. 데이터베이스 명령어
+```
+명령어는 대.소문자 구분 없이 사용가능
+```
 * DDL
 > DB 및 TABLE 생성 (CREATE)
 ```
@@ -49,6 +51,9 @@ name VARCHAR(20),
 phone VARCHAR(20),
 email VARCHAR(20),
 PRIMARY KEY(phone));
+
+* 자료형
+> VARCHAR -> 자바의 String으로 생각
 ```
 
 > ALTER
@@ -57,8 +62,7 @@ PRIMARY KEY(phone));
 
 > TRUNCATE (DML 성질) : 틀만 남겨두고 모든 데이터 삭제
 
-* 자료형
-> VARCHAR -> 자바의 String으로 생각
+
 ```
 자바에서는 " " 큰 따옴표로 구분했지만
 DB에서는 ' ' 작은 따옴표로 구분함
