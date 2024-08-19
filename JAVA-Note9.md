@@ -76,6 +76,119 @@ DB에서는 ' ' 작은 따옴표로 구분함
 
 
 
+### 2.  DB 연결 방법
+```
+1. 빌드 패스 (Build Path)
+> jar 파일 업로드
+Build Path -> configure Build Path -> Libraries -> ClassPath -> Add External JARs
+
+
+
+2. JDBC Driver 필요 (DB벤더마다 다름)
+ex) Class.forName("com.mysql.cj.jdbc.Driver");  --> MySql 연결
+
+Class.forName("oracle.jdbc.OracleDriver"); --> Oracle 연결
+
+
+
+3. 연결 필요 정보
+> DBMS가 설치된 컴퓨터의 IP주소 (localhost 사용)
+> DBMS가 허용하는 포트 번호
+> 사용자(DB계정) 및 비밀번호
+> 사용하고자 하는 DB 이름 필요
+ex) String url = "jdbc:mysql://localhost:3306/DBExam"; // 드라이버/DB 서버 ip:포트 번호/DB명
+    String id = "root"; // DB 아이디
+    String pwd = "1234"; // DB 비밀번호
+			
+    con = DriverManager.getConnection(url, id, pwd); // DriverManager는 getter메소드임
+
+
+
+4. SQL문 실행을 위한 Statement, PreparedStatement 객체 생성
+
+
+
+5. 
+
+```
+
+* Statement, PreparedStatement 차이점
+```
+* Statement 활용
+
+ex) String sql = "INSERT INTO person VALUES ('이자바', '010-1443-4331', 'Lee@a.com', 19)";
+			
+	// new 키워드 X -> con 을 통해 접근
+	Statement st = con.createStatement();
+			
+	// 데이터 추가 명령 전송
+	int row = st.executeUpdate(sql);
+
+
+
+
+* PreparedStatement 활용 (더 많이 사용됨 -> 추가할 값이 많아서 더 편리함)
+> 값과 분리 -> 값을 넣을 때는 setter 메소드 사용 (DB에서 설정한 자료형으로 설정  ex) name속성이 VARCHAR 형이면 setString)
+> 실제 값이 들어갈 자리에 ? 가 들어감 (속성만큼 ?를 넣어야 함)
+
+	String sql2 = "INSERT INTO person VALUES (?, ?, ?, ?)";
+
+	PreparedStatement ps = con.prepareStatement(sql2);
+			
+	ps.setString(1, "장길동"); // DB는 인덱스 1부터 시작 -> 첫 번째 인덱스 자리에 값 넣기
+	ps.setString(2, "010-5555-3333"); // 두 번째 인덱스 자리에 값 넣기
+	ps.setString(3, "jang@a.com"); // 세 번째 인덱스 자리에 값 넣기
+	ps.setInt(4, 21); // 네 번째 인덱스 자리에 값 넣기
+			
+	int row2 = ps.executeUpdate(); // SQL문 실행
+```
+ 
+
+* DB 실행
+> INSERT 
+```
+객체명.executeUpdate();
+
+
+지역 변수를 새로 선언해서 해당 객체 명으로 실행함.
+
+ex) int row = ps.executeUpdate(); // SQL문 실행
+
+
+if(row > 0)
+	System.out.println("저장 성공");
+else {
+	System.out.println("데이터 저장 실패");
+}
+```
+
+> SELECT
+```
+객체명.executeQuery();
+ex) String sql = "SELECT * From users WHERE userid = ? ";
+			
+			ps = con.prepareStatement(sql);
+			ps.setString(1, "hong");
+			
+			row = ps.executeQuery();
+			
+			if(row.next()) {
+				System.out.println("데이터 조회 성공");
+				String name = row.getString("username");
+				int age = row.getInt("userage");
+				
+				System.out.println("유저 이름 : " + name);
+				System.out.println("유저 나이 : " + age);
+			}
+			else {
+				System.out.println("데이터 조회 실패..");
+			}
+
+
+```
+
+
+
 
 
 
