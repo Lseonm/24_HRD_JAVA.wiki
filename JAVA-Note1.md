@@ -12,6 +12,8 @@
 
 * Alt + Shift + R : Rename
 
+* 원하는 부분 드래그 후 Ctrl + Shift + F : 이클립스 코드 정렬 시키기
+
 ***
 
 
