@@ -112,7 +112,9 @@ ex) String url = "jdbc:mysql://localhost:3306/DBExam"; // 드라이버/DB 서버
 
 
 
-5. 
+5. ResultSet으로 확인
+ex) ResultSet row = st.executeQuery(sql); // SQL문 실행 (executeQuery);
+
 
 ```
 
