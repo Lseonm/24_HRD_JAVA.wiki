@@ -1,4 +1,4 @@
-### shortcut key
+## shortcut key
 * 새로 만들기 : Ctrl + n 
 
 * 출력문 : sysout + (Ctrl + SpaceBar) + Enter
@@ -15,7 +15,7 @@
 ***
 
 
-### USE TIP
+## USE TIP
 * import static java.lang.System.out;
 ```
 out.println(" "); 만 써도 출력문 출력됨
