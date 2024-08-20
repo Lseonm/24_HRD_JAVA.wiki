@@ -13,7 +13,8 @@
 ```
 > DriverManager 클래스 : JDBC Driver 관리 및 DB와 연결해 Connection 구현 객체 생성
 
-> Connection 인터페이스 : Statement, PreparedStatement, CallableStatement 구현 객체 생성 및 트랜잭션 처리 및 DB 연결 끊을 때 사용
+> Connection 인터페이스 : Statement, PreparedStatement, CallableStatement 구현 객체 생성 및 
+  트랜잭션 처리 및 DB 연결 끊을 때 사용
 ```
 ```
 > Statement 인터페이스 : SQL의 DDL, DML 실행 시 사용
