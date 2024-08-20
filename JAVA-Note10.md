@@ -5,7 +5,7 @@
 ### 1. 데이터베이스 복습
 * DB 연결 및 연산 메소드화
 
-예제 : [DB 연결 메소드](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day10/ConnectDB.java)
+예제 : [DB 연결 및 종료 메소드 구현](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day10/ConnectDB.java)
 
 [DB 연결 테스트](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day10/ConnectDBTest.java)
 
