@@ -2,10 +2,6 @@
 ## JAVA
 
 ### 1. 자바 환경설정
-https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 JDK22 다운로드)
-
-https://www.eclipse.org/downloads/ (이클립스 다운로드)
-
 
 
 ###  2. JAVA 기본
