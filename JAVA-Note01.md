@@ -120,6 +120,3 @@ https://www.eclipse.org/downloads/ (이클립스 다운로드)
 > 웹 풀스택 개발자 기본 : 자바, 스프링, 자바스크립트
 
 * CodeUp (코딩 테스트 등)
-
-* 개발자용 폰트 (가독성 향상)
-> https://github.com/naver/d2codingfont (D2 Conding Font)
