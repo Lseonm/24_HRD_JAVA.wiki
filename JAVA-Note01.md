@@ -1,11 +1,6 @@
 # 객체지향프로그래밍 기초 Day1
 ## JAVA
 
-### 교수님 JAVA 참고자료
-https://github.com/heegyun?tab=repositories
-***
-
-
 ### 1. 자바 환경설정
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 JDK22 다운로드)
 
