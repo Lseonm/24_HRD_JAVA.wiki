@@ -15,3 +15,11 @@ https://github.com/naver/d2codingfont
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (오라클 JDK22 다운로드)
 
 https://www.eclipse.org/downloads/ (이클립스 다운로드)
+
+
+### DB 설치
+* Oracle 
+Eneterprise Edition : https://www.oracle.com/database/technologies/oracle-database-software-downloads.html#19c
+
+* MySQL
+Windows (x86, 64-bit), MSI Installer : https://dev.mysql.com/downloads/mysql/
