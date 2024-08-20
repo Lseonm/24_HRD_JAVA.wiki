@@ -194,6 +194,22 @@ ex) String sql = "SELECT * From users WHERE userid = ? ";
 
 ```
 
+예제 : [DB Test](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/DBTest.java)
+
+[Board INSERT](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/BoardsInsertEx.java)
+[Board SELECT](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/BoardsSelectEx.java)
+
+[Person](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/Person.java)
+[Person SELECT](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/personSelectEx.java)
+
+[Users](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/Users.java)
+[Users INSERT](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/UsersInsertEx.java)
+[Users SELECT](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/UsersSelectEx.java)
+
+
+
+
+
 
 
 
