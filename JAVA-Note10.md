@@ -12,6 +12,8 @@
 ### 2. 게시판 구현
 [게시판](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day10/Board.java)
 
+[유저](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/Users.java)
+
 [게시판 메인](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day10/BoardMain.java)
 
 [게시판 기능](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day10/DataModel.java)
