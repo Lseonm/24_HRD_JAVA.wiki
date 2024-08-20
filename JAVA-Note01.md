@@ -1,10 +1,7 @@
 # 객체지향프로그래밍 기초 Day1
 ## JAVA
 
-### 1. 자바 환경설정
-
-
-###  2. JAVA 기본
+###  1. JAVA 기본
 예제 : [Ex01](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/Hello.java)
 
 * Programming
@@ -41,7 +38,7 @@
 
 
 
-### 3. 변수 1
+### 2. 변수 1
 예제 : [Ex02](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest1.java)
 
 * 메모리 주소를 기억하기 어려워 변수로 라벨을 붙여 기억하기 쉽게 만듬
@@ -59,7 +56,7 @@
 * 자료형은 크게 기본형(int, String 등)과 참조형(new String, interface 등)으로 나뉨
 
 
-### 4. 변수 2
+### 3. 변수 2
 예제
 [Ex03](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest2.java)
 [Ex04](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest3.java)
@@ -80,7 +77,7 @@
 > 문자열(숫자)을 정수형으로 타입을 바꿔줌
 
 
-### 5. 입력 함수 Scanner
+### 4. 입력 함수 Scanner
 예제
 [Ex05](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest4.java)
 [Ex06](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day01/VarTest5.java)
