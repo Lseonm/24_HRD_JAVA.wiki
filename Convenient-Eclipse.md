@@ -35,16 +35,22 @@ getter,setter 메소드 생성
 하단바에 [한] 아이콘에서 한국어 (Microsoft 입력기) 클릭
 ```
 
-* Ctrl + SpaceBar
+* 구문 자동 완성 기능
 ```
-try ~ catch 문 등 자동 완성 기능 : try + (Ctrl + SpaceBar)
+~~ + (Ctrl + SpaceBar) + Enter
 ```
 ```
-인터페이스를 구현할 클래스에서 Ctrl + SpaceBar를 하면 자동으로 오버라이딩할 메소드가 나옴
+ex) try ~ catch 문 등 자동 완성 기능 : try + (Ctrl + SpaceBar) + Enter
+ex) 출력문 : sysout + (Ctrl + SpaceBar) + Enter
 ```
+
+* 인터페이스 메소드 오버라이딩
 ```
 인터페이스를 구현하는 클래스에서 추상 메소드가 없으면 클래스명에 오류가 뜨는데
 그 오류를 클릭하면 메소드 오버라이딩이 안된 것들 모두 오버라이딩할 수 있음
+```
+```
+인터페이스를 구현할 클래스에서 Ctrl + SpaceBar를 하면 자동으로 오버라이딩할 메소드가 나옴
 ```
 
 * 파일 경로를 넣을 때는 역슬래시를 2번 \\ 이나 슬래스 1번 / 을 써줘야 함
