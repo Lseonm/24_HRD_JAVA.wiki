@@ -335,15 +335,3 @@ public void method() {
 
 
 ### TIP
-* 파일 경로를 넣을 때는 역슬래시를 2번 \\ 이나 슬래스 1번 / 을 써줘야 함
-```
-ex) FileReader fr = new FileReader("src\\day07\\FileOut.java");
-
-ex) File file = new File("C:/Temp/file.txt");
-```
-
-* 이클립스 코드 정렬 시키기
-```
-원하는 부분 드래그 후 
-Ctrl + Shift + F
-```
