@@ -41,13 +41,6 @@
 ```
 
 
-* Oracle 설치
-> Eneterprise Edition : https://www.oracle.com/database/technologies/oracle-database-software-downloads.html#19c
-
-* MySQL 설치 (mysql 설치함)
-> Windows (x86, 64-bit), MSI Installer : https://dev.mysql.com/downloads/mysql/
-
-
 ### 2. 데이터베이스 명령어
 ```
 명령어는 대.소문자 구분 없이 사용가능
