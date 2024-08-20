@@ -2,7 +2,7 @@
 ## JAVA
 
 
-### 1. 자바 데이터베이스
+### 1. 데이터베이스
 예제 : [DB Test](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/DBTest.java)
 
 [Board INSERT](https://github.com/Lseonm/24_HRD_JAVA/blob/main/day09/BoardsInsertEx.java)
