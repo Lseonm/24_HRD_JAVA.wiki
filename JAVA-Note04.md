@@ -185,11 +185,6 @@ Source -> Generate Getters and Setters
 
 
 ### TIP
-* import static java.lang.System.out;
-```
-out.println(" "); 만 써도 출력문 출력됨
-```
-
 * 디지털 문해력 키우기 (생각한 대로 코드 작성 및 코드 읽기)
 
 * 객체 생성 방법
@@ -198,14 +193,4 @@ out.println(" "); 만 써도 출력문 출력됨
 
 	accountArray.add(newAccount);
 
-```
-
-* 이클립스에서 한글 상태, 영문 상태별 단축키
-```
-영문 상태일 경우 주석 단축키 사용 안됨
-```
-
-* 이클립스 메뉴 사용
-```
-> 메뉴 Source 에 미리 정의된 메소드 형태 사용 가능
 ```
