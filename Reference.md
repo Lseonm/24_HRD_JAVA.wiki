@@ -27,4 +27,4 @@ Eneterprise Edition : https://www.oracle.com/database/technologies/oracle-databa
 * MySQL
 > MySQL Community Server 9.0.1 다운
 
-InnovationWindows (x86, 64-bit), MSI Installer : https://dev.mysql.com/downloads/mysql/
+InnovationWindows (x86, 64-bit), MSI Installer : https://dev.mysql.com/downloads/
