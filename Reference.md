@@ -25,4 +25,6 @@ https://github.com/naver/d2codingfont
 Eneterprise Edition : https://www.oracle.com/database/technologies/oracle-database-software-downloads.html#19c
 
 * MySQL
-Windows (x86, 64-bit), MSI Installer : https://dev.mysql.com/downloads/mysql/
+> MySQL Community Server 9.0.1 다운
+
+InnovationWindows (x86, 64-bit), MSI Installer : https://dev.mysql.com/downloads/mysql/
